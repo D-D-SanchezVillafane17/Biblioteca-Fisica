@@ -8,6 +8,14 @@ Plataforma web educativa para la gestión académica y distribución de material
 
 ---
 
+## 🎥 Video de Presentación
+
+> 📂 **[Ver Galería Completa de Videos por Módulos 👉](./DEMO.md)**
+
+*(Haz clic debajo de esta línea en el editor de GitHub ✏️ y arrastra aquí tu video `.mp4` de menos de 10 MB)*
+
+---
+
 ## 💡 Enfoque de Desarrollo: Vibecoding + Seguridad Aplicada
 
 El código fuente de la aplicación fue construido iterativamente bajo el paradigma de **Vibecoding**, priorizando velocidad de prototipado funcional y experiencia de usuario, para posteriormente someter tanto la aplicación como el servidor a un proceso riguroso de **endurecimiento, micro-segmentación y pruebas de intrusión defensiva**:
