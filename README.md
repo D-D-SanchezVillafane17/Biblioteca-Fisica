@@ -79,7 +79,7 @@ El sistema está desplegado sobre **Ubuntu Server** mediante contenedores aislad
 
 Proyecto desarrollado de forma colaborativa por estudiantes de **Ingeniería de Sistemas e Informática**:
 
-* **Denzhel Sanchez Villafane** — *Estudiante de Ingeniería de Sistemas e Informática* (Desarrollo de software, *Vibecoding* e interés en **Informática Cuántica**).
-* **Liliana Pablo Castillejo** — *Estudiante de Ingeniería de Sistemas e Informática* (Apoyo en la implementación de la infraestructura y desarrollo).
-* **Renzo Farfán Huaccha** — *Estudiante de Ingeniería de Sistemas e Informática*.
-* **Sebastian Cuya Araujo** — *Estudiante de Ingeniería de Sistemas e Informática*.
+* **Denzhel Sanchez Villafane** — *Estudiante de Ingeniería de Sistemas e Informática* (Arquitectura e infraestructura humana, seguridad del servidor, desarrollo de software, *Vibecoding*, apoyo en diseño, lógica y modelo de negocio, e interés en **Informática Cuántica**).
+* **Liliana Pablo Castillejo** — *Estudiante de Ingeniería de Sistemas e Informática* (Creación e implementación íntegra de la base de datos PostgreSQL, co-autoría en la infraestructura humana y apoyo en el diseño de la plataforma).
+* **Sebastian Cuya Araujo** — *Estudiante de Ingeniería de Sistemas e Informática* (Apoyo en el diseño de interfaz y lógica de funcionamiento de la página web).
+* **Renzo Farfán Huaccha** — *Estudiante de Ingeniería de Sistemas e Informática* (Apoyo en la estructuración y definición del modelo de negocio).
