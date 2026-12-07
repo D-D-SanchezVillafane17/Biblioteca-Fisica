@@ -9,28 +9,44 @@ En esta galería visual se detalla paso a paso la experiencia de usuario, las he
 ## 1. Página de Inicio y Vista General
 Recorrido por la pantalla principal de bienvenida, presentación de la plataforma educativa y navegación inicial.
 
-*(Arrastra aquí tu video de demostración en `.mp4`)*
+
+
+https://github.com/user-attachments/assets/5036e849-5a7e-48c1-b928-a8f7ce97239d
+
+
 
 ---
 
 ## 2. Aula Virtual, Progreso Académico y Material Docente
 Exploración del entorno del estudiante: visualización del aula, seguimiento de progreso y acceso al material compartido por el profesor.
 
-*(Arrastra aquí tu video de demostración en `.mp4`)*
+
+
+https://github.com/user-attachments/assets/21ac5fa0-34b6-4a44-9e16-2f52eb194aec
+
+
 
 ---
 
 ## 3. Personalización Visual: Modo Claro y Modo Oscuro
 Comparativa en tiempo real del cambio de tema visual (Light / Dark Mode) adaptado para lectura cómoda.
 
-*(Arrastra aquí tu video de demostración en `.mp4`)*
+
+
+https://github.com/user-attachments/assets/e2fe938a-3dc4-495e-b565-ec23200b4eb7
+
+
 
 ---
 
 ## 4. Opciones de Accesibilidad e Inclusión
 Demostración de las herramientas de accesibilidad integradas en la interfaz para facilitar el uso a todos los estudiantes.
 
-*(Arrastra aquí tu video de demostración en `.mp4`)*
+
+
+https://github.com/user-attachments/assets/79e85a62-44c1-466e-be0b-cb0058af7a91
+
+
 
 ---
 
