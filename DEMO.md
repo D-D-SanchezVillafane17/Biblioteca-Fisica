@@ -60,8 +60,3 @@ https://github.com/user-attachments/assets/a0986123-1165-4d69-b573-5291e262f983
 
 
 ---
-
-## 6. Panel de Gestión Docente (Profesor)
-Vista administrativa del módulo del profesor para la publicación, organización y control de recursos educativos de Física.
-
-*(Arrastra aquí tu video de demostración en `.mp4`)*
