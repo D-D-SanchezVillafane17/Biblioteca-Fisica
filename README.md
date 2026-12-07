@@ -84,3 +84,4 @@ Proyecto desarrollado de forma colaborativa por estudiantes de **Ingeniería de 
 * **Sebastian Cuya Araujo** — *Estudiante de Ingeniería de Sistemas e Informática* (Apoyo en el diseño de interfaz y lógica de funcionamiento de la página web).
 * **Renzo Farfán Huaccha** — *Estudiante de Ingeniería de Sistemas e Informática* (Apoyo en la estructuración y definición del modelo de negocio).
 
+
