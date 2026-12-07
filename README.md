@@ -17,6 +17,16 @@ El código fuente de la aplicación fue construido iterativamente bajo el paradi
 
 ---
 
+## 🔐 Matriz de Control de Acceso (RBAC)
+
+| Rol | Nivel de Acceso | Capacidades Principales | Método de Validación |
+| :--- | :--- | :--- | :--- |
+| **Administrador TI** | Total | Gestión de usuarios, auditoría de accesos, generación y control de licencias institucionales | Credenciales + Hash `bcrypt` + Token JWT |
+| **Profesor** | Académico | Subida, organización y publicación de material didáctico y guías de Física (límite 20 MB) | Licencia Docente (`FIS-XXXX-XXXX`) + JWT |
+| **Alumno** | Lectura | Consulta y descarga segura de recursos académicos asignados por nivel | Licencia Estudiantil + JWT |
+
+---
+
 ## 🏗️ Arquitectura de Infraestructura y Defensa en Profundidad
 
 El sistema está desplegado sobre **Ubuntu Server** mediante contenedores aislados en redes lógicas independientes (`frontend_net` y `backend_net` interna sin salida a internet):
