@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170" role="img" aria-label="Gráfica velocidad-tiempo recta inclinada y gráfica posición-tiempo curva">
+  <g font-family="sans-serif" font-size="12" fill="#333">
+    <!-- Gráfica 1: velocidad vs tiempo -->
+    <line x1="30" y1="140" x2="190" y2="140" stroke="#333" stroke-width="2"/>
+    <line x1="30" y1="140" x2="30" y2="15" stroke="#333" stroke-width="2"/>
+    <text x="185" y="158">t (s)</text>
+    <text x="2" y="12">v (m/s)</text>
+    <polygon points="30,120 180,35 180,140 30,140" fill="#27ae60" opacity="0.25"/>
+    <line x1="30" y1="120" x2="180" y2="35" stroke="#2f80ed" stroke-width="3"/>
+    <text x="48" y="80" fill="#2f80ed">pendiente = a</text>
+    <text x="90" y="128" fill="#1e7b45">área = d</text>
+    <text x="40" y="166">Velocidad – tiempo: recta</text>
+
+    <!-- Gráfica 2: posición vs tiempo (parábola) -->
+    <line x1="240" y1="140" x2="400" y2="140" stroke="#333" stroke-width="2"/>
+    <line x1="240" y1="140" x2="240" y2="15" stroke="#333" stroke-width="2"/>
+    <text x="395" y="158">t (s)</text>
+    <text x="214" y="12">x (m)</text>
+    <path d="M240 140 Q330 138 385 25" fill="none" stroke="#eb5757" stroke-width="3"/>
+    <text x="252" y="70" fill="#eb5757">curva (parábola)</text>
+    <text x="250" y="166">Posición – tiempo: curva</text>
+  </g>
+</svg>

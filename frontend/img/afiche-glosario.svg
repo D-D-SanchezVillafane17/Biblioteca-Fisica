@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- afiche del Glosario: papel blanco con chinche roja -->
+  <rect x="4" y="4" width="292" height="392" rx="10" fill="#fbfaf6"/>
+  <rect x="4" y="4" width="292" height="12" rx="6" fill="#2f7a5a"/>
+  <circle cx="150" cy="40" r="12" fill="#d1495b"/>
+  <circle cx="146" cy="36" r="4" fill="#f2a3ad"/>
+  <g font-family="Space Grotesk, Segoe UI, Arial, sans-serif" text-anchor="middle" fill="#1d1e21">
+    <text x="150" y="105" font-size="38" font-weight="700">Glosario</text>
+    <text x="150" y="175" font-size="52" font-weight="700">A → Z</text>
+    <g font-size="25" fill="#3d4046" font-family="Segoe UI, Arial, sans-serif">
+      <text x="150" y="235">Vector</text>
+      <text x="150" y="280">Inercia</text>
+      <text x="150" y="325">Gravedad</text>
+    </g>
+  </g>
+</svg>

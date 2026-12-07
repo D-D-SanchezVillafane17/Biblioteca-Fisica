@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260">
+<g fill="none" stroke="#1d1e21" stroke-opacity="0.07" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<!-- pokébola -->
+<circle cx="40" cy="42" r="20"/><path d="M20 42h13M47 42h13"/><circle cx="40" cy="42" r="6"/>
+<!-- átomo -->
+<g transform="translate(190 50)"><ellipse rx="26" ry="9"/><ellipse rx="26" ry="9" transform="rotate(60)"/><ellipse rx="26" ry="9" transform="rotate(-60)"/><circle r="3" fill="#1d1e21" fill-opacity="0.07"/></g>
+<!-- profesor: pelo, ojos y lentes -->
+<g transform="translate(125 135)"><path d="M-24 -6c-6-14 6-26 16-22 4-10 20-10 24 0 10-4 22 8 16 22"/><circle cx="-8" cy="0" r="4"/><circle cx="8" cy="0" r="4"/><circle cx="-9" cy="14" r="6"/><circle cx="9" cy="14" r="6"/><path d="M-3 14h6"/></g>
+<!-- vectores -->
+<path d="M30 200h50M70 192l10 8-10 8M30 200l32-36M54 164l8 0 0 8"/>
+<!-- manzana que cae -->
+<g transform="translate(215 175)"><path d="M0 -6c-10-6-18 2-16 12 2 10 10 14 16 10 6 4 14 0 16-10 2-10-6-18-16-12z"/><path d="M0 -6v-8M2 -12c4-4 8-4 10-2"/><path d="M-6 -34v12M6 -38v14"/></g>
+<!-- péndulo -->
+<path d="M110 20h40M130 20l14 40"/><circle cx="146" cy="66" r="6"/>
+<!-- onda -->
+<path d="M150 235c10-16 20-16 30 0s20 16 30 0 20-16 30 0"/>
+<!-- pokébola chica -->
+<circle cx="70" cy="125" r="11"/><path d="M59 125h7M74 125h7"/><circle cx="70" cy="125" r="3"/>
+</g>
+<text x="18" y="248" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#1d1e21" fill-opacity="0.07">F = m·a</text>
+</svg>

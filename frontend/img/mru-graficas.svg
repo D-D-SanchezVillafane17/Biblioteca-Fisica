@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170" role="img" aria-label="Gráfica posición-tiempo recta inclinada y gráfica velocidad-tiempo horizontal">
+  <g font-family="sans-serif" font-size="12" fill="#333">
+    <!-- Gráfica 1: posición (x) vs tiempo (t) -->
+    <line x1="30" y1="140" x2="190" y2="140" stroke="#333" stroke-width="2"/>
+    <line x1="30" y1="140" x2="30" y2="15" stroke="#333" stroke-width="2"/>
+    <text x="185" y="158">t (s)</text>
+    <text x="4" y="20">x (m)</text>
+    <line x1="30" y1="130" x2="180" y2="30" stroke="#2f80ed" stroke-width="3"/>
+    <text x="70" y="70" fill="#2f80ed">pendiente = v</text>
+    <text x="60" y="166">Posición – tiempo: recta</text>
+
+    <!-- Gráfica 2: velocidad (v) vs tiempo (t) -->
+    <line x1="240" y1="140" x2="400" y2="140" stroke="#333" stroke-width="2"/>
+    <line x1="240" y1="140" x2="240" y2="15" stroke="#333" stroke-width="2"/>
+    <text x="395" y="158">t (s)</text>
+    <text x="210" y="20">v (m/s)</text>
+    <rect x="240" y="70" width="140" height="70" fill="#27ae60" opacity="0.25"/>
+    <line x1="240" y1="70" x2="380" y2="70" stroke="#27ae60" stroke-width="3"/>
+    <text x="270" y="112" fill="#1e7b45">área = distancia</text>
+    <text x="250" y="166">Velocidad – tiempo: horizontal</text>
+  </g>
+</svg>

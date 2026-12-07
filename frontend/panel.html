@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel · Biblioteca de Física</title>
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ================= ENCABEZADO ================= -->
+  <header class="cabecera">
+    <div class="logo">
+      <img src="img/logo.png" alt="Biblioteca de Física">
+    </div>
+    <nav class="pestanas" aria-label="Páginas">
+      <ul>
+        <li><a href="index.html" class="pestana">Inicio</a></li>
+        <li><a href="aula.html" class="pestana">Aula</a></li>
+      </ul>
+    </nav>
+    <button class="icono-btn" id="btnMenu" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg>
+    </button>
+  </header>
+
+  <!-- ================= MENÚ LATERAL ================= -->
+  <div class="velo" id="velo"></div>
+  <aside class="menu-lateral" id="menuLateral" aria-label="Menú">
+    <div class="dex-luces" aria-hidden="true"><span class="lente"></span><span class="led r"></span><span class="led a"></span><span class="led v"></span><span class="dex-titulo">Física·Dex</span></div>
+    <button class="cerrar" id="btnCerrarMenu" aria-label="Cerrar menú">✕</button>
+    <div class="perfil">
+      <svg class="avatar" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path class="mitad" d="M2 12a10 10 0 0 1 20 0z"/><path d="M2 12h7M15 12h7"/><circle cx="12" cy="12" r="3"/></svg>
+      <div>
+        <p class="perfil-nombre" id="perfilNombre">Invitado</p>
+        <p class="perfil-correo" id="perfilCorreo">invitado@correo.com</p>
+      </div>
+    </div>
+    <a class="btn-mi-progreso" href="aula.html#progreso" id="lat-5">
+      <span class="mp-texto"><b>Mi progreso</b><span class="mp-barra"><span id="mpRelleno"></span></span><small id="mpCuenta">0 de 6 libros</small></span>
+      <span class="mp-estante" id="mpLomos" aria-hidden="true"></span>
+    </a>
+    <nav aria-label="Secciones">
+      <p class="menu-titulo">Inicio</p>
+      <ul class="baldosas">
+        <li style="--t:#f4a62a"><a href="index.html#dia-a-dia" id="lat-0" data-dex="N.º 001 · DÍA A DÍA"><span class="m-texto"><b>La física en tu día a día</b><small>Física en tu vida diaria</small></span><span class="m-burbuja" aria-hidden="true"></span><img class="m-ilus" src="img/carrito.png" alt=""></a></li>
+        <li style="--t:#e45a6e"><a href="index.html#nosotros" id="lat-1" data-dex="N.º 002 · EQUIPO"><span class="m-texto"><b>Quiénes somos</b><small>El equipo y el profesor</small></span><span class="m-burbuja" aria-hidden="true"></span><img class="m-ilus" src="img/profesor-sticker.png" alt=""></a></li>
+        <li style="--t:#3b9a9c"><a href="index.html#misiones" id="lat-6" data-dex="N.º 003 · RETOS"><span class="m-texto"><b>Misiones diarias</b><small>3 retos nuevos cada día</small></span><span class="m-burbuja" aria-hidden="true"></span><img class="m-ilus" src="img/estrella.png" alt=""></a></li>
+      </ul>
+      <p class="menu-titulo">Aula</p>
+      <ul class="baldosas">
+        <li style="--t:#3b7dd8"><a href="aula.html#formulario" id="lat-2" data-dex="N.º 004 · FÓRMULAS"><span class="m-texto"><b>Formulario</b><small>Todas las fórmulas juntas</small></span><span class="m-burbuja" aria-hidden="true"></span><img class="m-ilus" src="img/afiche-formulario.svg" alt=""></a></li>
+        <li style="--t:#36b37e"><a href="aula.html#laboratorio" id="lat-3" data-dex="N.º 005 · LAB"><span class="m-texto"><b>Laboratorio</b><small>Simula y experimenta</small></span><span class="m-burbuja" aria-hidden="true"></span><img class="m-ilus" src="img/matraz.png" alt=""></a></li>
+        <li style="--t:#9b59d0"><a href="aula.html#glosario" id="lat-4" data-dex="N.º 006 · PALABRAS"><span class="m-texto"><b>Glosario</b><small>Palabras de la A a la Z</small></span><span class="m-burbuja" aria-hidden="true"></span><img class="m-ilus" src="img/afiche-glosario.svg" alt=""></a></li>
+      </ul>
+    </nav>
+    <!-- ACCESIBILIDAD -->
+    <div class="ajustes-lateral">
+      <p class="menu-titulo">Accesibilidad</p>
+      <div class="fila-ajuste">
+        <span>Modo</span>
+        <div class="opciones">
+          <button class="icono-btn" id="btnOscuro" aria-label="Modo oscuro" title="Modo oscuro">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.5A7.5 7.5 0 0 1 9.5 4.5a7.5 7.5 0 1 0 10 10z"/></svg>
+          </button>
+          <button class="icono-btn" id="btnClaro" aria-label="Modo claro" title="Modo claro">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.6"/><path d="M12 2.5v1.5M12 20v1.5M2.5 12H4M20 12h1.5M5.3 5.3l1 1M17.7 17.7l1 1M5.3 18.7l1-1M17.7 6.3l1-1"/></svg>
+          </button>
+          <button class="icono-btn" id="btnContraste" aria-label="Alto contraste" title="Alto contraste">
+            <!-- círculo mitad lleno: el ícono típico de contraste -->
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="relleno-icono" d="M12 3.5a8.5 8.5 0 0 1 0 17z"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="fila-ajuste">
+        <span>Tamaño de letra</span>
+        <div class="opciones">
+          <button class="icono-btn texto-btn" id="btnLetraMenos" aria-label="Letra más pequeña">A−</button>
+          <span class="valor-letra" id="valorLetra">100%</span>
+          <button class="icono-btn texto-btn" id="btnLetraMas" aria-label="Letra más grande">A+</button>
+        </div>
+      </div>
+      <div class="fila-ajuste">
+        <span>Fuente para dislexia</span>
+        <button class="interruptor" id="btnDislexia" aria-label="Fuente más fácil de leer">No</button>
+      </div>
+      <div class="fila-ajuste">
+        <span>Reducir estímulos</span>
+        <button class="interruptor" id="btnReducir" aria-label="Reducir estímulos (sin animaciones)">No</button>
+      </div>
+    </div>
+    <button class="btn-sesion" id="btnSesion">Cerrar sesión</button>
+  </aside>
+
+  <main class="panel-main">
+    <section class="seccion panel-gestion">
+      <div class="panel-cabecera">
+        <div>
+          <p class="hero-sub" id="panelRol">Panel</p>
+          <h1 id="panelTitulo">Panel</h1>
+          <p class="ayuda" id="panelAyuda"></p>
+        </div>
+        <ul class="panel-resumen" id="panelResumen"></ul>
+      </div>
+      <div class="tabs-prog panel-tabs" role="tablist" id="panelTabs"></div>
+      <div id="panelContenido"></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p><b>Biblioteca de Física</b> · Proyecto de Diseño Web · 2026</p>
+  </footer>
+
+  <script src="js/datos.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/perfil.js"></script>
+  <script src="js/roles.js"></script>
+  <script src="js/panel.js"></script>
+</body>
+</html>

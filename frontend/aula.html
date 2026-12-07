@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aula · Biblioteca de Física</title>
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ================= ENCABEZADO ================= -->
+  <header class="cabecera">
+    <div class="logo">
+      <img src="img/logo.png" alt="Biblioteca de Física">
+    </div>
+    <nav class="pestanas" aria-label="Páginas">
+      <ul>
+        <li><a href="index.html" class="pestana">Inicio</a></li>
+        <li><a href="aula.html" class="pestana actual">Aula</a></li>
+      </ul>
+    </nav>
+    <button class="icono-btn" id="btnMenu" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg>
+    </button>
+  </header>
+
+  <!-- ================= MENÚ LATERAL ================= -->
+  <div class="velo" id="velo"></div>
+  <aside class="menu-lateral" id="menuLateral" aria-label="Menú">
+    <div class="dex-luces" aria-hidden="true"><span class="lente"></span><span class="led r"></span><span class="led a"></span><span class="led v"></span><span class="dex-titulo">Física·Dex</span></div>
+    <button class="cerrar" id="btnCerrarMenu" aria-label="Cerrar menú">✕</button>
+    <div class="perfil">
+      <svg class="avatar" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path class="mitad" d="M2 12a10 10 0 0 1 20 0z"/><path d="M2 12h7M15 12h7"/><circle cx="12" cy="12" r="3"/></svg>
+      <div>
+        <p class="perfil-nombre" id="perfilNombre">Invitado</p>
+        <p class="perfil-correo" id="perfilCorreo">invitado@correo.com</p>
+      </div>
+    </div>
+    <a class="btn-mi-progreso" href="aula.html#progreso" id="lat-5">
+      <span class="mp-texto"><b>Mi progreso</b><span class="mp-barra"><span id="mpRelleno"></span></span><small id="mpCuenta">0 de 6 libros</small></span>
+      <span class="mp-estante" id="mpLomos" aria-hidden="true"></span>
+    </a>
+    <nav aria-label="Secciones">
+      <p class="menu-titulo">Inicio</p>
+      <ul class="baldosas">
+        <li style="--t:#f4a62a"><a href="index.html#dia-a-dia" id="lat-0" data-dex="N.º 001 · DÍA A DÍA"><span class="m-texto"><b>La física en tu día a día</b><small>Física en tu vida diaria</small></span><span class="m-burbuja" aria-hidden="true"></span><img class="m-ilus" src="img/carrito.png" alt=""></a></li>
+        <li style="--t:#e45a6e"><a href="index.html#nosotros" id="lat-1" data-dex="N.º 002 · EQUIPO"><span class="m-texto"><b>Quiénes somos</b><small>El equipo y el profesor</small></span><span class="m-burbuja" aria-hidden="true"></span><img class="m-ilus" src="img/profesor-sticker.png" alt=""></a></li>
+        <li style="--t:#3b9a9c"><a href="index.html#misiones" id="lat-6" data-dex="N.º 003 · RETOS"><span class="m-texto"><b>Misiones diarias</b><small>3 retos nuevos cada día</small></span><span class="m-burbuja" aria-hidden="true"></span><img class="m-ilus" src="img/estrella.png" alt=""></a></li>
+      </ul>
+      <p class="menu-titulo">Aula</p>
+      <ul class="baldosas">
+        <li style="--t:#3b7dd8"><a href="aula.html#formulario" id="lat-2" data-dex="N.º 004 · FÓRMULAS"><span class="m-texto"><b>Formulario</b><small>Todas las fórmulas juntas</small></span><span class="m-burbuja" aria-hidden="true"></span><img class="m-ilus" src="img/afiche-formulario.svg" alt=""></a></li>
+        <li style="--t:#36b37e"><a href="aula.html#laboratorio" id="lat-3" data-dex="N.º 005 · LAB"><span class="m-texto"><b>Laboratorio</b><small>Simula y experimenta</small></span><span class="m-burbuja" aria-hidden="true"></span><img class="m-ilus" src="img/matraz.png" alt=""></a></li>
+        <li style="--t:#9b59d0"><a href="aula.html#glosario" id="lat-4" data-dex="N.º 006 · PALABRAS"><span class="m-texto"><b>Glosario</b><small>Palabras de la A a la Z</small></span><span class="m-burbuja" aria-hidden="true"></span><img class="m-ilus" src="img/afiche-glosario.svg" alt=""></a></li>
+      </ul>
+    </nav>
+    <!-- ACCESIBILIDAD -->
+    <div class="ajustes-lateral">
+      <p class="menu-titulo">Accesibilidad</p>
+      <div class="fila-ajuste">
+        <span>Modo</span>
+        <div class="opciones">
+          <button class="icono-btn" id="btnOscuro" aria-label="Modo oscuro" title="Modo oscuro">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.5A7.5 7.5 0 0 1 9.5 4.5a7.5 7.5 0 1 0 10 10z"/></svg>
+          </button>
+          <button class="icono-btn" id="btnClaro" aria-label="Modo claro" title="Modo claro">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.6"/><path d="M12 2.5v1.5M12 20v1.5M2.5 12H4M20 12h1.5M5.3 5.3l1 1M17.7 17.7l1 1M5.3 18.7l1-1M17.7 6.3l1-1"/></svg>
+          </button>
+          <button class="icono-btn" id="btnContraste" aria-label="Alto contraste" title="Alto contraste">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="relleno-icono" d="M12 3.5a8.5 8.5 0 0 1 0 17z"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="fila-ajuste">
+        <span>Tamaño de letra</span>
+        <div class="opciones">
+          <button class="icono-btn texto-btn" id="btnLetraMenos" aria-label="Letra más pequeña">A−</button>
+          <span class="valor-letra" id="valorLetra">100%</span>
+          <button class="icono-btn texto-btn" id="btnLetraMas" aria-label="Letra más grande">A+</button>
+        </div>
+      </div>
+      <div class="fila-ajuste">
+        <span>Fuente para dislexia</span>
+        <button class="interruptor" id="btnDislexia" aria-label="Fuente más fácil de leer">No</button>
+      </div>
+      <div class="fila-ajuste">
+        <span>Reducir estímulos</span>
+        <button class="interruptor" id="btnReducir" aria-label="Reducir estímulos (sin animaciones)">No</button>
+      </div>
+    </div>
+    <button class="btn-sesion" id="btnSesion">Cerrar sesión</button>
+  </aside>
+
+  <main class="aula-main">
+    <!-- ================= EL AULA ================= -->
+
+    <section class="aula" id="aula" aria-label="Aula de física">
+
+      <div class="ventana" aria-hidden="true">
+        <video class="v-noche" src="video/ventana-noche.mp4" poster="img/ventana-noche.jpg" autoplay muted loop playsinline></video>
+        <video class="v-dia" src="video/ventana-dia.mp4" poster="img/ventana-dia.jpg" autoplay muted loop playsinline></video>
+        <img class="i-noche" src="img/ventana-noche.jpg" alt="">
+        <img class="i-dia" src="img/ventana-dia.jpg" alt="">
+      </div>
+
+
+      <div class="zona-librero" id="biblioteca">
+        <p class="placa">Biblioteca</p>
+        <ul class="libros" id="estante"></ul>
+      </div>
+
+
+      <button class="afiche afiche-formulario" id="objFormulario" aria-label="Abrir el formulario">
+        <img src="img/afiche-formulario.svg" alt="">
+        <span class="placa">Formulario</span>
+      </button>
+      <button class="afiche afiche-glosario" id="objGlosario" aria-label="Abrir el glosario">
+        <img src="img/afiche-glosario.svg" alt="">
+        <span class="placa">Glosario</span>
+      </button>
+
+
+      <button class="mesa" id="objLaboratorio" aria-label="Abrir el laboratorio">
+        <span class="mesa-objetos" aria-hidden="true">
+          <!-- matraz con 3 burbujas que suben -->
+          <span class="obj obj-matraz">
+            <img src="img/matraz.png" alt="">
+            <span class="burbuja b1"></span><span class="burbuja b2"></span><span class="burbuja b3"></span>
+          </span>
+          <!-- cronómetro: la aguja es un span que gira sobre la imagen -->
+          <span class="obj obj-cronometro">
+            <img src="img/cronometro.png" alt="">
+            <span class="aguja"></span><span class="eje"></span>
+          </span>
+          <!-- carrito: avanza un poco al pasar el mouse por la mesa -->
+          <span class="obj obj-carrito">
+            <img src="img/carrito.png" alt="">
+          </span>
+        </span>
+        <img class="mesa-img" src="img/mesa.png" alt="">
+        <span class="placa">Laboratorio</span>
+      </button>
+
+      <div class="profesor" id="profesor">
+        <p class="globo" id="globo">¡Bienvenido al aula! Toca un objeto para empezar.</p>
+        <button class="btn-profe" id="btnProfesor" aria-label="Pedir un consejo al profesor">
+          <img src="img/profesor.png" alt="Professor Tangrowth, el profesor del aula">
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= VENTANAS DE LAS SECCIONES ================= -->
+  <div class="modal" id="modal-formulario" role="dialog" aria-modal="true" aria-label="Formulario">
+    <div class="modal-caja">
+      <button class="cerrar" id="cerrar-formulario" aria-label="Cerrar">✕</button>
+      <h2>Formulario</h2>
+      <p class="ayuda">Todas las fórmulas de la biblioteca en una sola tabla.</p>
+      <div class="panel panel-tabla">
+        <table class="tabla-formulas">
+          <thead>
+            <tr><th>Libro</th><th>Para hallar</th><th>Fórmula</th><th>Unidad</th></tr>
+          </thead>
+          <tbody id="cuerpoFormulas"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-laboratorio" role="dialog" aria-modal="true" aria-label="Laboratorio">
+    <div class="modal-caja">
+      <button class="cerrar" id="cerrar-laboratorio" aria-label="Cerrar">✕</button>
+      <h2>Laboratorio</h2>
+      <p class="ayuda">Experimenta con los números y mira qué pasa.</p>
+      <div class="lab">
+        <!-- Simulador de MRU -->
+        <form class="panel" id="formSimulador">
+          <h3>Simulador de MRU</h3>
+          <div class="campos">
+            <label>Velocidad (m/s)
+              <input type="number" id="labVelocidad" min="1" max="50" value="10">
+            </label>
+            <label>Tiempo (s)
+              <input type="number" id="labTiempo" min="1" max="20" value="5">
+            </label>
+          </div>
+          <button class="btn" type="button" id="btnSimular">Simular</button>
+          <div class="pista" aria-hidden="true">
+            <span class="auto" id="labAuto">🚗</span>
+          </div>
+          <p class="resultado-lab" id="labResultado">d = v · t</p>
+        </form>
+
+        <div class="panel" id="conversor">
+          <h3>Conversor de velocidad</h3>
+          <div class="campos">
+            <label>Valor
+              <input type="number" id="convValor" step="any" value="72">
+            </label>
+          </div>
+          <div class="botones-fila">
+            <button class="btn" type="button" id="btnAms">km/h → m/s</button>
+            <button class="btn btn-sec" type="button" id="btnAkmh">m/s → km/h</button>
+          </div>
+          <p class="resultado-lab" id="convResultado">72 km/h = 20 m/s</p>
+        </div>
+
+        <div class="panel lab-ancho" id="labVectores">
+          <h3>Suma de vectores</h3>
+          <div class="vec-columnas">
+            <div>
+            <p class="ayuda">Camina A metros al este y B metros al norte. ¿Cuál es tu desplazamiento?</p>
+            <div class="campos">
+              <label>A: al este (m)
+                <input type="number" id="vecA" min="1" max="100" value="40">
+              </label>
+              <label>B: al norte (m)
+                <input type="number" id="vecB" min="1" max="100" value="30">
+              </label>
+            </div>
+            <button class="btn" type="button" id="btnVectores">Sumar</button>
+            <p class="resultado-lab" id="vecResultado">R = √(A² + B²)</p>
+            </div>
+            <svg class="vector-dibujo" viewBox="0 0 420 240" aria-label="Dibujo de los vectores A, B y la resultante R">
+              <defs>
+                <marker id="punta-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b7dd8"/></marker>
+                <marker id="punta-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2e9c6a"/></marker>
+                <marker id="punta-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d1495b"/></marker>
+              </defs>
+              <g id="vecDibujo"></g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-glosario" role="dialog" aria-modal="true" aria-label="Glosario">
+    <div class="modal-caja">
+      <button class="cerrar" id="cerrar-glosario" aria-label="Cerrar">✕</button>
+      <h2>Glosario</h2>
+      <p class="ayuda">Toca una palabra para ver qué significa.</p>
+      <ul class="glosario" id="listaGlosario"></ul>
+    </div>
+  </div>
+
+  <!-- MI PROGRESO: el contenido lo arma aula.js (dibujarProgreso) -->
+  <div class="capa-estrellas" id="capaEstrellas" role="dialog" aria-label="Resultado del cuestionario">
+    <div class="caja-estrellas">
+      <p class="titulo-estrellas">¡Cuestionario terminado!</p>
+      <div class="fila-estrellas" id="filaEstrellas"></div>
+      <p id="textoEstrellas"></p>
+      <button class="btn" id="cerrarEstrellas">Seguir</button>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-progreso" role="dialog" aria-modal="true" aria-label="Mi progreso">
+    <div class="modal-caja">
+      <button class="cerrar" id="cerrar-progreso" aria-label="Cerrar">✕</button>
+      <h2>Mi progreso</h2>
+      <p class="ayuda">Lo que ya dominas y lo que te falta. Un libro cuenta como resuelto cuando revisas su cuestionario.</p>
+      <div id="contenidoProgreso"></div>
+    </div>
+  </div>
+
+  <!-- ================= VISOR ================= -->
+  <div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Libro abierto">
+    <div class="visor-barra">
+      <span class="visor-titulo" id="visorTitulo"></span>
+      <span class="visor-pagina" id="numeroPagina"></span>
+      <button class="cerrar" id="btnCerrar" aria-label="Cerrar libro">✕</button>
+    </div>
+    <div class="libro3d" id="libro">
+      <div class="paginas" id="paginas"></div>
+      <article class="pag fijo" id="fijo" aria-hidden="true"></article>
+      <div class="hoja" id="hoja" aria-hidden="true">
+        <article class="pag cara frente" id="hojaFrente"></article>
+        <article class="pag cara dorso" id="hojaDorso"></article>
+      </div>
+      <div class="tapa" id="tapa" aria-hidden="true">
+        <div class="frente portada" id="tapaFrente"></div>
+        <article class="pag dorso" id="tapaDorso"></article>
+      </div>
+    </div>
+    <div class="controles">
+      <button class="btn" id="btnAnterior">◀ Anterior</button>
+      <button class="btn" id="btnSiguiente">Siguiente ▶</button>
+    </div>
+  </div>
+
+  <script src="js/datos.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/aula.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/perfil.js"></script>
+  <script src="js/roles.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+fondo.mp4 = video de la bienvenida en modo claro (de dia).
+fondo-noche.mp4 = video de la bienvenida en modo oscuro (de noche).
+ventana-noche.mp4 y ventana-dia.mp4 = la ventana del aula en cada modo.
+Si cambias un video, actualiza su imagen fija en img/
+(hero-poster.jpg, hero-poster-noche.jpg, hero-estatico*.jpg, ventana-*.jpg).

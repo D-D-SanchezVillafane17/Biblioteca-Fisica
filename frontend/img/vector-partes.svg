@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" role="img" aria-label="Partes de un vector: origen, módulo, dirección y sentido">
+  <g font-family="sans-serif" font-size="13" fill="#333">
+    <!-- eje horizontal de referencia -->
+    <line x1="40" y1="150" x2="370" y2="150" stroke="#999" stroke-width="2" stroke-dasharray="6 5"/>
+    <!-- el vector -->
+    <line x1="60" y1="150" x2="290" y2="40" stroke="#2f80ed" stroke-width="4"/>
+    <polygon points="306,32 284,32 292,50" fill="#2f80ed"/>
+    <circle cx="60" cy="150" r="6" fill="#333"/>
+    <text x="22" y="176">origen</text>
+    <!-- ángulo θ = dirección -->
+    <path d="M120 150 A60 60 0 0 0 114 125" fill="none" stroke="#eb5757" stroke-width="2.5"/>
+    <text x="132" y="145" fill="#eb5757">θ (dirección)</text>
+    <!-- módulo y sentido -->
+    <text x="140" y="80" fill="#2f80ed" transform="rotate(-25 140 80)">módulo = tamaño</text>
+    <text x="250" y="24" fill="#27ae60">sentido →</text>
+    <text x="300" y="168" fill="#777">eje de referencia</text>
+  </g>
+</svg>

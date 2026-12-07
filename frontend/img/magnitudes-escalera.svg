@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 190" role="img" aria-label="Escalera de unidades de longitud: cada escalón hacia abajo multiplica por 10">
+  <g font-family="sans-serif" font-size="13" text-anchor="middle">
+    <!-- escalones: de km (arriba) a mm (abajo) -->
+    <g fill="#c8aa6e" stroke="#7a5f2b" stroke-width="1.5">
+      <rect x="10" y="10" width="56" height="26" rx="4"/>
+      <rect x="70" y="35" width="56" height="26" rx="4"/>
+      <rect x="130" y="60" width="56" height="26" rx="4"/>
+      <rect x="190" y="85" width="56" height="26" rx="4"/>
+      <rect x="250" y="110" width="56" height="26" rx="4"/>
+      <rect x="310" y="135" width="56" height="26" rx="4"/>
+      <rect x="370" y="160" width="56" height="26" rx="4"/>
+    </g>
+    <g fill="#2a2118" font-weight="bold">
+      <text x="38" y="28">km</text>
+      <text x="98" y="53">hm</text>
+      <text x="158" y="78">dam</text>
+      <text x="218" y="103">m</text>
+      <text x="278" y="128">dm</text>
+      <text x="338" y="153">cm</text>
+      <text x="398" y="178">mm</text>
+    </g>
+    <!-- indicaciones -->
+    <g fill="#9c7e3f">
+      <text x="300" y="30">bajar un escalón: × 10</text>
+      <text x="300" y="50">subir un escalón: ÷ 10</text>
+    </g>
+    <text x="70" y="170" fill="#9c7e3f">1 km = 1000 m</text>
+  </g>
+</svg>

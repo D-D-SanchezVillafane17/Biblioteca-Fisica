@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250" role="img" aria-label="Una pelota que cae recorre cada segundo más distancia que el anterior">
+  <g font-family="sans-serif" font-size="12" fill="#333" transform="translate(50 0)">
+    <!-- regla vertical: 1 m = 2,5 px (de 0 a 80 m) -->
+    <line x1="120" y1="20" x2="120" y2="220" stroke="#999" stroke-width="2"/>
+    <!-- posiciones de la pelota cada segundo (g = 10 m/s²): 0, 5, 20, 45, 80 m -->
+    <circle cx="150" cy="20" r="9" fill="#2f80ed" opacity="0.35"/>
+    <circle cx="150" cy="32.5" r="9" fill="#2f80ed" opacity="0.45"/>
+    <circle cx="150" cy="70" r="9" fill="#2f80ed" opacity="0.6"/>
+    <circle cx="150" cy="132.5" r="9" fill="#2f80ed" opacity="0.8"/>
+    <circle cx="150" cy="220" r="9" fill="#2f80ed"/>
+    <g text-anchor="end">
+      <text x="112" y="20">t = 0 s · 0 m</text>
+      <text x="112" y="44">1 s · 5 m</text>
+      <text x="112" y="74">2 s · 20 m</text>
+      <text x="112" y="137">3 s · 45 m</text>
+      <text x="112" y="224">4 s · 80 m</text>
+    </g>
+    <g fill="#eb5757">
+      <text x="168" y="20">v = 0</text>
+      <text x="168" y="44">v = 10 m/s</text>
+      <text x="168" y="74">v = 20 m/s</text>
+      <text x="168" y="137">v = 30 m/s</text>
+      <text x="168" y="224">v = 40 m/s</text>
+    </g>
+    <!-- flecha de g -->
+    <line x1="290" y1="60" x2="290" y2="170" stroke="#27ae60" stroke-width="3"/>
+    <polygon points="290,184 282,168 298,168" fill="#27ae60"/>
+    <text x="281" y="50" fill="#27ae60">g</text>
+  </g>
+</svg>

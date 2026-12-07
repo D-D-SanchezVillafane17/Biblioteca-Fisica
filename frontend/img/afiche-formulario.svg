@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- afiche del Formulario: papel blanco con chinche roja -->
+  <rect x="4" y="4" width="292" height="392" rx="10" fill="#fbfaf6"/>
+  <rect x="4" y="4" width="292" height="12" rx="6" fill="#2f5f95"/>
+  <circle cx="150" cy="40" r="12" fill="#d1495b"/>
+  <circle cx="146" cy="36" r="4" fill="#f2a3ad"/>
+  <g font-family="Space Grotesk, Segoe UI, Arial, sans-serif" text-anchor="middle" fill="#1d1e21">
+    <text x="150" y="105" font-size="38" font-weight="700">Formulario</text>
+    <g font-size="25" fill="#3d4046" font-family="Segoe UI, Arial, sans-serif">
+      <text x="150" y="170">v = d / t</text>
+      <text x="150" y="220">F = m · a</text>
+      <text x="150" y="270">P = m · g</text>
+      <text x="150" y="320">R = √(A² + B²)</text>
+    </g>
+  </g>
+</svg>

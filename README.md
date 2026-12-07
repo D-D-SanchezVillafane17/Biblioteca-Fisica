@@ -1,0 +1,82 @@
+# 📚 Biblioteca Digital de Física — Plataforma Educativa & Arquitectura Zero Trust
+
+![Node.js](https://shields.io)
+![PostgreSQL](https://shields.io)
+![Docker](https://shields.io)
+![WAF](https://shields.io)
+![CIS Benchmark](https://shields.io)
+![Vibecoding](https://shields.io)
+
+Plataforma web educativa para la gestión académica y distribución de material de Física con control de acceso basado en roles (**TI / Administrador**, **Profesor** y **Alumno**), desarrollada mediante **Vibecoding (desarrollo ágil asistido por IA)** y respaldada por una infraestructura **DevSecOps / Zero Trust** auditada bajo estándares **OWASP** y **CIS Benchmark**.
+
+---
+
+## 💡 Enfoque de Desarrollo: Vibecoding + Seguridad Aplicada
+
+El código fuente de la aplicación fue construido iterativamente bajo el paradigma de **Vibecoding**, priorizando velocidad de prototipado funcional y experiencia de usuario, para posteriormente someter tanto la aplicación como el servidor a un proceso riguroso de **endurecimiento, micro-segmentación y pruebas de intrusión defensiva**:
+
+* **Iteración rápida de producto:** Diseño de flujos RBAC, validación por licencias institucionales y paneles administrativos en Node.js + PostgreSQL.
+* **Validación y blindaje real:** Mitigación de riesgos típicos de código generado por IA mediante controles externos e internos (`bcrypt` + Salt, *Account Lockout*, WAF OWASP CRS y restricción de subidas).
+
+---
+
+## 🏗️ Arquitectura de Infraestructura y Defensa en Profundidad
+
+El sistema está desplegado sobre **Ubuntu Server** mediante contenedores aislados en redes lógicas independientes (`frontend_net` y `backend_net` interna sin salida a internet):
+
+```text
+[ Cliente / Navegador ]
+         │  HTTPS (TLS + Cabeceras OWASP)
+         ▼
+[ Nginx Proxy Manager ] ──► Límite de carga 20MB (Anti-DoS) + TLS Termination
+         │
+         ▼
+[ WAF ModSecurity v3 ]  ──► OWASP Core Rule Set v4 (Bloqueo XSS / SQLi -> HTTP 403)
+         │  (frontend_net)
+         ▼
+[ Aplicación Node.js ]  ──► API REST + JWT + Account Lockout + Bcrypt
+         │  (backend_net - Red Interna Aislada)
+         ▼
+[ Base de Datos PostgreSQL ] ──► Sin exposición externa de puertos
+```
+
+---
+
+## 🛡️ Controles de Ciberseguridad Implementados
+
+### 1. Seguridad de Aplicación y Autenticación
+* **Control de Acceso Basado en Roles (RBAC):** Perfiles diferenciados para **Administrador TI**, **Docente** y **Estudiante** mediante tokens **JWT** y licencias institucionales (`FIS-XXXX-XXXX`).
+* **Protección de Credenciales:** Almacenamiento mediante hashing criptográfico unidireccional **`bcrypt` + Salt** único por usuario.
+* **Política Anti-Fuerza Bruta (*Account Lockout*):** Bloqueo temporal automático de cuenta tras 3 intentos fallidos consecutivos registrados en base de datos.
+
+### 2. Seguridad Perimetral y de Red (*Zero Trust*)
+* **Web Application Firewall (WAF):** **ModSecurity v3 + OWASP CRS v4** activo inspeccionando tráfico HTTP/HTTPS y bloqueando inyecciones SQL (`SQLi`) y `Cross-Site Scripting (XSS)`.
+* **Micro-segmentación Docker:** Separación estricta entre capa de presentación (`frontend_net`) y capa de persistencia (`backend_net` con `internal: true`).
+* **Firewall UFW & Fail2Ban:** Política de denegación por defecto con principio de mínimo privilegio y bloqueo automático de intrusiones SSH.
+* **Mitigación de Carga Maliciosa:** Restricción perimetral de tamaño máximo (`client_max_body_size 20M`), cabeceras `X-Content-Type-Options: nosniff`, `X-Frame-Options` y permisos sin ejecución (`644`) en almacenamiento.
+
+### 3. Hardening y Continuidad de Negocio (DRP)
+* **Auditoría CIS Benchmark:** Sistema operativo endurecido a nivel de kernel (`sysctl`), auditoría de eventos (`auditd`) y políticas PAM, alcanzando un **Hardening Index de 70** verificado con **Lynis**.
+* **Respaldos Cifrados y DRP:** Copias de seguridad automatizadas cifradas con **GPG (AES-256)** y replicación hacia nodo secundario mediante túnel cifrado **WireGuard**.
+
+---
+
+## 🚀 Despliegue Rápido (Desarrollo Local)
+
+1. **Clonar el repositorio:**
+   ```bash
+   git clone https://github.com
+   cd Biblioteca-Fisica
+   ```
+2. **Configurar variables de entorno:**
+   Crea un archivo `.env` con tus credenciales locales de PostgreSQL y clave JWT.
+3. **Instalar dependencias y ejecutar:**
+   ```bash
+   npm install
+   npm start
+   ```
+
+---
+
+## 👨‍💻 Autor
+**Denzhel Sanchez Villafane** — Ingeniería de Sistemas, Ciberseguridad & Vibecoding

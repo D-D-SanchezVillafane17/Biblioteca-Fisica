@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 130" role="img" aria-label="Un auto avanza 20 metros cada segundo">
+  <!-- pista -->
+  <line x1="20" y1="80" x2="380" y2="80" stroke="#555" stroke-width="3"/>
+  <!-- marcas de posición cada 20 m -->
+  <g font-family="sans-serif" font-size="12" fill="#333" text-anchor="middle">
+    <line x1="40" y1="74" x2="40" y2="86" stroke="#555" stroke-width="2"/><text x="40" y="102">0 m</text><text x="40" y="120">t = 0 s</text>
+    <line x1="120" y1="74" x2="120" y2="86" stroke="#555" stroke-width="2"/><text x="120" y="102">20 m</text><text x="120" y="120">t = 1 s</text>
+    <line x1="200" y1="74" x2="200" y2="86" stroke="#555" stroke-width="2"/><text x="200" y="102">40 m</text><text x="200" y="120">t = 2 s</text>
+    <line x1="280" y1="74" x2="280" y2="86" stroke="#555" stroke-width="2"/><text x="280" y="102">60 m</text><text x="280" y="120">t = 3 s</text>
+    <line x1="360" y1="74" x2="360" y2="86" stroke="#555" stroke-width="2"/><text x="360" y="102">80 m</text><text x="360" y="120">t = 4 s</text>
+  </g>
+  <!-- el auto (un rectángulo con ruedas) en cada instante -->
+  <g fill="#2f80ed" opacity="0.35">
+    <rect x="25" y="48" width="30" height="16" rx="4"/>
+    <rect x="105" y="48" width="30" height="16" rx="4"/>
+    <rect x="185" y="48" width="30" height="16" rx="4"/>
+    <rect x="265" y="48" width="30" height="16" rx="4"/>
+  </g>
+  <rect x="345" y="48" width="30" height="16" rx="4" fill="#2f80ed"/>
+  <circle cx="352" cy="66" r="5" fill="#222"/><circle cx="368" cy="66" r="5" fill="#222"/>
+  <!-- flecha de velocidad constante -->
+  <line x1="40" y1="22" x2="350" y2="22" stroke="#eb5757" stroke-width="3"/>
+  <polygon points="350,15 364,22 350,29" fill="#eb5757"/>
+  <text x="200" y="16" font-family="sans-serif" font-size="13" fill="#eb5757" text-anchor="middle">v = 20 m/s (siempre igual)</text>
+</svg>
