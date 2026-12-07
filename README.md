@@ -12,7 +12,9 @@ Plataforma web educativa para la gestión académica y distribución de material
 
 > 📂 **[Ver Galería Completa de Videos por Módulos 👉](./DEMO.md)**
 
-*(Haz clic debajo de esta línea en el editor de GitHub ✏️ y arrastra aquí tu video `.mp4` de menos de 10 MB)*
+
+https://github.com/user-attachments/assets/04263bdc-3c1b-4642-96a1-32ee6d6459ae
+
 
 ---
 
