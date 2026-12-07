@@ -86,3 +86,9 @@ Proyecto desarrollado de forma colaborativa por estudiantes de **Ingeniería de 
 
 
 
+
+---
+
+## 🙌 Agradecimientos (QA & Testing)
+
+* Muchas gracias a **Fabio Aguero Ubillus** por su valioso apoyo como *tester* de la plataforma, realizando pruebas funcionales y de experiencia de usuario para validar el correcto funcionamiento del sistema.
