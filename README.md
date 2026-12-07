@@ -1,11 +1,8 @@
 # 📚 Biblioteca Digital de Física — Plataforma Educativa & Arquitectura Zero Trust
 
-![Node.js](https://shields.io)
-![PostgreSQL](https://shields.io)
-![Docker](https://shields.io)
-![WAF](https://shields.io)
-![CIS Benchmark](https://shields.io)
-![Vibecoding](https://shields.io)
+`🟢 Node.js / Express` · `🐘 PostgreSQL` · `🐳 Docker Microsegmentation` · `🛡️ ModSecurity OWASP CRS` · `🐧 CIS Benchmark (Lynis 70)` · `✨ Vibecoding + DevSecOps`
+
+
 
 Plataforma web educativa para la gestión académica y distribución de material de Física con control de acceso basado en roles (**TI / Administrador**, **Profesor** y **Alumno**), desarrollada mediante **Vibecoding (desarrollo ágil asistido por IA)** y respaldada por una infraestructura **DevSecOps / Zero Trust** auditada bajo estándares **OWASP** y **CIS Benchmark**.
 
