@@ -94,6 +94,9 @@ Durante las fases de pruebas funcionales, auditoría técnica y validación con 
 * **Observabilidad y Monitoreo Centralizado:** Integrar paneles de métricas en tiempo real (como Prometheus + Grafana o Wazuh) para visualizar alertas del WAF ModSecurity y eventos de bloqueo de cuentas desde una interfaz unificada.
 * **Pruebas Automatizadas (QA):** Ampliar la cobertura de pruebas unitarias y de integración dentro del pipeline de GitHub Actions para validar automáticamente endpoints críticos ante cada cambio.
 
+> 💬 **¿Probaste la plataforma y tienes alguna sugerencia o encontraste algo por mejorar?**  
+> ¡Tu retroalimentación es bienvenida! Puedes abrir un ticket en la pestaña **[Issues](https://github.com)** de este repositorio para compartir ideas, reportar errores o proponer mejoras para las próximas versiones.
+
 ---
 
 ## 👥 Equipo de Desarrollo (Autores)
