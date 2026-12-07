@@ -53,7 +53,11 @@ https://github.com/user-attachments/assets/79e85a62-44c1-466e-be0b-cb0058af7a91
 ## 5. Autenticación e Inicio de Sesión
 Flujo de acceso seguro a la plataforma mediante credenciales y validación de roles.
 
-*(Arrastra aquí tu video de demostración en `.mp4`)*
+
+
+https://github.com/user-attachments/assets/a0986123-1165-4d69-b573-5291e262f983
+
+
 
 ---
 
