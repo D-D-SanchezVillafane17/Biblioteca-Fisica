@@ -85,6 +85,17 @@ El sistema está desplegado sobre **Ubuntu Server** mediante contenedores aislad
 
 ---
 
+## 🔄 Retroalimentación, Lecciones Aprendidas y Roadmap de Mejora
+
+Durante las fases de pruebas funcionales, auditoría técnica y validación con usuarios, el equipo recibió retroalimentación valiosa que permitió identificar oportunidades de evolución para futuras versiones:
+
+* **Optimización de Flujos de Registro y Onboarding:** Simplificar el proceso de alta y asignación de licencias institucionales (`FIS-XXXX-XXXX`) para que docentes y administradores gestionen lotes completos de alumnos en un solo paso.
+* **Experiencia de Usuario (UI/UX) y Búsqueda Avanzada:** Incorporar filtros dinámicos por tema de Física, nivel académico y previsualización rápida de documentos PDF sin necesidad de descarga previa.
+* **Observabilidad y Monitoreo Centralizado:** Integrar paneles de métricas en tiempo real (como Prometheus + Grafana o Wazuh) para visualizar alertas del WAF ModSecurity y eventos de bloqueo de cuentas desde una interfaz unificada.
+* **Pruebas Automatizadas (QA):** Ampliar la cobertura de pruebas unitarias y de integración dentro del pipeline de GitHub Actions para validar automáticamente endpoints críticos ante cada cambio.
+
+---
+
 ## 👥 Equipo de Desarrollo (Autores)
 
 Proyecto desarrollado de forma colaborativa por estudiantes de **Ingeniería de Sistemas e Informática**:
