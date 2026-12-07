@@ -78,5 +78,11 @@ El sistema está desplegado sobre **Ubuntu Server** mediante contenedores aislad
 
 ---
 
-## 👨‍💻 Autor
-**Denzhel Sanchez Villafane** — Ingeniería de Sistemas, Ciberseguridad & Vibecoding
+## 👥 Equipo de Desarrollo (Autores)
+
+Proyecto desarrollado de forma colaborativa por estudiantes de **Ingeniería de Sistemas e Informática**:
+
+* **Denzhel Sanchez Villafane** — *Estudiante de Ingeniería de Sistemas e Informática* (Desarrollo de software, *Vibecoding* e interés en **Informática Cuántica**).
+* **Liliana Pablo Castillejo** — *Estudiante de Ingeniería de Sistemas e Informática*.
+* **Renzo Farfán Huaccha** — *Estudiante de Ingeniería de Sistemas e Informática*.
+* **Sebastian Cuya Araujo** — *Estudiante de Ingeniería de Sistemas e Informática*.
