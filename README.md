@@ -80,6 +80,6 @@ El sistema está desplegado sobre **Ubuntu Server** mediante contenedores aislad
 Proyecto desarrollado de forma colaborativa por estudiantes de **Ingeniería de Sistemas e Informática**:
 
 * **Denzhel Sanchez Villafane** — *Estudiante de Ingeniería de Sistemas e Informática* (Desarrollo de software, *Vibecoding* e interés en **Informática Cuántica**).
-* **Liliana Pablo Castillejo** — *Estudiante de Ingeniería de Sistemas e Informática*.
+* **Liliana Pablo Castillejo** — *Estudiante de Ingeniería de Sistemas e Informática* (Apoyo en la implementación de la infraestructura y desarrollo).
 * **Renzo Farfán Huaccha** — *Estudiante de Ingeniería de Sistemas e Informática*.
 * **Sebastian Cuya Araujo** — *Estudiante de Ingeniería de Sistemas e Informática*.
