@@ -85,3 +85,4 @@ Proyecto desarrollado de forma colaborativa por estudiantes de **Ingeniería de 
 * **Renzo Farfán Huaccha** — *Estudiante de Ingeniería de Sistemas e Informática* (Apoyo en la estructuración y definición del modelo de negocio).
 
 
+
