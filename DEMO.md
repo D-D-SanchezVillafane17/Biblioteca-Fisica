@@ -1,7 +1,3 @@
-
-https://github.com/user-attachments/assets/12750839-5e3c-45e7-be26-e64c856f0b88
-
-https://github.com/user-attachments/assets/958aad82-0993-496f-adf6-583a613730b2
 # 🎥 Demostración y Recorrido del Sistema — Biblioteca Digital de Física
 
 En esta galería visual se detalla paso a paso la experiencia de usuario, las herramientas de accesibilidad y los distintos módulos funcionales de la plataforma educativa.
